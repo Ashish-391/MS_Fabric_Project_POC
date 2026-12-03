@@ -1,0 +1,2497 @@
+{
+ "generated_at": "2026-12-02T07:29:54Z",
+ "first_day": "2025-07-20",
+ "last_day": "2026-11-29",
+ "days": [
+  {
+   "date": "2025-07-20",
+   "pages": 1,
+   "events": 13
+  },
+  {
+   "date": "2025-07-21",
+   "pages": 1,
+   "events": 33
+  },
+  {
+   "date": "2025-07-22",
+   "pages": 1,
+   "events": 62
+  },
+  {
+   "date": "2025-07-23",
+   "pages": 1,
+   "events": 87
+  },
+  {
+   "date": "2025-07-24",
+   "pages": 1,
+   "events": 75
+  },
+  {
+   "date": "2025-07-25",
+   "pages": 1,
+   "events": 92
+  },
+  {
+   "date": "2025-07-26",
+   "pages": 1,
+   "events": 81
+  },
+  {
+   "date": "2025-07-27",
+   "pages": 1,
+   "events": 76
+  },
+  {
+   "date": "2025-07-28",
+   "pages": 1,
+   "events": 79
+  },
+  {
+   "date": "2025-07-29",
+   "pages": 1,
+   "events": 87
+  },
+  {
+   "date": "2025-07-30",
+   "pages": 1,
+   "events": 88
+  },
+  {
+   "date": "2025-07-31",
+   "pages": 1,
+   "events": 75
+  },
+  {
+   "date": "2025-08-01",
+   "pages": 1,
+   "events": 82
+  },
+  {
+   "date": "2025-08-02",
+   "pages": 1,
+   "events": 84
+  },
+  {
+   "date": "2025-08-03",
+   "pages": 1,
+   "events": 81
+  },
+  {
+   "date": "2025-08-04",
+   "pages": 1,
+   "events": 81
+  },
+  {
+   "date": "2025-08-05",
+   "pages": 1,
+   "events": 96
+  },
+  {
+   "date": "2025-08-06",
+   "pages": 1,
+   "events": 75
+  },
+  {
+   "date": "2025-08-07",
+   "pages": 1,
+   "events": 88
+  },
+  {
+   "date": "2025-08-08",
+   "pages": 1,
+   "events": 76
+  },
+  {
+   "date": "2025-08-09",
+   "pages": 1,
+   "events": 92
+  },
+  {
+   "date": "2025-08-10",
+   "pages": 1,
+   "events": 92
+  },
+  {
+   "date": "2025-08-11",
+   "pages": 1,
+   "events": 79
+  },
+  {
+   "date": "2025-08-12",
+   "pages": 1,
+   "events": 83
+  },
+  {
+   "date": "2025-08-13",
+   "pages": 1,
+   "events": 94
+  },
+  {
+   "date": "2025-08-14",
+   "pages": 1,
+   "events": 74
+  },
+  {
+   "date": "2025-08-15",
+   "pages": 1,
+   "events": 86
+  },
+  {
+   "date": "2025-08-16",
+   "pages": 1,
+   "events": 86
+  },
+  {
+   "date": "2025-08-17",
+   "pages": 1,
+   "events": 109
+  },
+  {
+   "date": "2025-08-18",
+   "pages": 1,
+   "events": 106
+  },
+  {
+   "date": "2025-08-19",
+   "pages": 1,
+   "events": 104
+  },
+  {
+   "date": "2025-08-20",
+   "pages": 1,
+   "events": 107
+  },
+  {
+   "date": "2025-08-21",
+   "pages": 1,
+   "events": 80
+  },
+  {
+   "date": "2025-08-22",
+   "pages": 1,
+   "events": 87
+  },
+  {
+   "date": "2025-08-23",
+   "pages": 1,
+   "events": 73
+  },
+  {
+   "date": "2025-08-24",
+   "pages": 1,
+   "events": 76
+  },
+  {
+   "date": "2025-08-25",
+   "pages": 1,
+   "events": 66
+  },
+  {
+   "date": "2025-08-26",
+   "pages": 1,
+   "events": 69
+  },
+  {
+   "date": "2025-08-27",
+   "pages": 1,
+   "events": 97
+  },
+  {
+   "date": "2025-08-28",
+   "pages": 1,
+   "events": 67
+  },
+  {
+   "date": "2025-08-29",
+   "pages": 1,
+   "events": 81
+  },
+  {
+   "date": "2025-08-30",
+   "pages": 1,
+   "events": 98
+  },
+  {
+   "date": "2025-08-31",
+   "pages": 1,
+   "events": 90
+  },
+  {
+   "date": "2025-09-01",
+   "pages": 1,
+   "events": 86
+  },
+  {
+   "date": "2025-09-02",
+   "pages": 1,
+   "events": 80
+  },
+  {
+   "date": "2025-09-03",
+   "pages": 1,
+   "events": 103
+  },
+  {
+   "date": "2025-09-04",
+   "pages": 1,
+   "events": 87
+  },
+  {
+   "date": "2025-09-05",
+   "pages": 1,
+   "events": 81
+  },
+  {
+   "date": "2025-09-06",
+   "pages": 1,
+   "events": 85
+  },
+  {
+   "date": "2025-09-07",
+   "pages": 1,
+   "events": 84
+  },
+  {
+   "date": "2025-09-08",
+   "pages": 1,
+   "events": 81
+  },
+  {
+   "date": "2025-09-09",
+   "pages": 1,
+   "events": 71
+  },
+  {
+   "date": "2025-09-10",
+   "pages": 1,
+   "events": 77
+  },
+  {
+   "date": "2025-09-11",
+   "pages": 1,
+   "events": 78
+  },
+  {
+   "date": "2025-09-12",
+   "pages": 1,
+   "events": 78
+  },
+  {
+   "date": "2025-09-13",
+   "pages": 1,
+   "events": 86
+  },
+  {
+   "date": "2025-09-14",
+   "pages": 1,
+   "events": 89
+  },
+  {
+   "date": "2025-09-15",
+   "pages": 1,
+   "events": 91
+  },
+  {
+   "date": "2025-09-16",
+   "pages": 1,
+   "events": 78
+  },
+  {
+   "date": "2025-09-17",
+   "pages": 1,
+   "events": 75
+  },
+  {
+   "date": "2025-09-18",
+   "pages": 1,
+   "events": 88
+  },
+  {
+   "date": "2025-09-19",
+   "pages": 1,
+   "events": 90
+  },
+  {
+   "date": "2025-09-20",
+   "pages": 1,
+   "events": 96
+  },
+  {
+   "date": "2025-09-21",
+   "pages": 1,
+   "events": 106
+  },
+  {
+   "date": "2025-09-22",
+   "pages": 1,
+   "events": 99
+  },
+  {
+   "date": "2025-09-23",
+   "pages": 1,
+   "events": 105
+  },
+  {
+   "date": "2025-09-24",
+   "pages": 1,
+   "events": 92
+  },
+  {
+   "date": "2025-09-25",
+   "pages": 1,
+   "events": 84
+  },
+  {
+   "date": "2025-09-26",
+   "pages": 1,
+   "events": 77
+  },
+  {
+   "date": "2025-09-27",
+   "pages": 1,
+   "events": 69
+  },
+  {
+   "date": "2025-09-28",
+   "pages": 1,
+   "events": 75
+  },
+  {
+   "date": "2025-09-29",
+   "pages": 1,
+   "events": 86
+  },
+  {
+   "date": "2025-09-30",
+   "pages": 1,
+   "events": 102
+  },
+  {
+   "date": "2025-10-01",
+   "pages": 1,
+   "events": 91
+  },
+  {
+   "date": "2025-10-02",
+   "pages": 1,
+   "events": 99
+  },
+  {
+   "date": "2025-10-03",
+   "pages": 1,
+   "events": 103
+  },
+  {
+   "date": "2025-10-04",
+   "pages": 1,
+   "events": 104
+  },
+  {
+   "date": "2025-10-05",
+   "pages": 1,
+   "events": 84
+  },
+  {
+   "date": "2025-10-06",
+   "pages": 1,
+   "events": 85
+  },
+  {
+   "date": "2025-10-07",
+   "pages": 1,
+   "events": 85
+  },
+  {
+   "date": "2025-10-08",
+   "pages": 1,
+   "events": 96
+  },
+  {
+   "date": "2025-10-09",
+   "pages": 1,
+   "events": 77
+  },
+  {
+   "date": "2025-10-10",
+   "pages": 1,
+   "events": 78
+  },
+  {
+   "date": "2025-10-11",
+   "pages": 1,
+   "events": 73
+  },
+  {
+   "date": "2025-10-12",
+   "pages": 1,
+   "events": 87
+  },
+  {
+   "date": "2025-10-13",
+   "pages": 1,
+   "events": 99
+  },
+  {
+   "date": "2025-10-14",
+   "pages": 1,
+   "events": 89
+  },
+  {
+   "date": "2025-10-15",
+   "pages": 1,
+   "events": 99
+  },
+  {
+   "date": "2025-10-16",
+   "pages": 1,
+   "events": 85
+  },
+  {
+   "date": "2025-10-17",
+   "pages": 1,
+   "events": 82
+  },
+  {
+   "date": "2025-10-18",
+   "pages": 1,
+   "events": 97
+  },
+  {
+   "date": "2025-10-19",
+   "pages": 1,
+   "events": 94
+  },
+  {
+   "date": "2025-10-20",
+   "pages": 1,
+   "events": 102
+  },
+  {
+   "date": "2025-10-21",
+   "pages": 1,
+   "events": 99
+  },
+  {
+   "date": "2025-10-22",
+   "pages": 1,
+   "events": 83
+  },
+  {
+   "date": "2025-10-23",
+   "pages": 1,
+   "events": 103
+  },
+  {
+   "date": "2025-10-24",
+   "pages": 1,
+   "events": 80
+  },
+  {
+   "date": "2025-10-25",
+   "pages": 1,
+   "events": 96
+  },
+  {
+   "date": "2025-10-26",
+   "pages": 1,
+   "events": 72
+  },
+  {
+   "date": "2025-10-27",
+   "pages": 1,
+   "events": 98
+  },
+  {
+   "date": "2025-10-28",
+   "pages": 1,
+   "events": 74
+  },
+  {
+   "date": "2025-10-29",
+   "pages": 1,
+   "events": 71
+  },
+  {
+   "date": "2025-10-30",
+   "pages": 1,
+   "events": 97
+  },
+  {
+   "date": "2025-10-31",
+   "pages": 1,
+   "events": 92
+  },
+  {
+   "date": "2025-11-01",
+   "pages": 1,
+   "events": 89
+  },
+  {
+   "date": "2025-11-02",
+   "pages": 1,
+   "events": 84
+  },
+  {
+   "date": "2025-11-03",
+   "pages": 1,
+   "events": 96
+  },
+  {
+   "date": "2025-11-04",
+   "pages": 1,
+   "events": 88
+  },
+  {
+   "date": "2025-11-05",
+   "pages": 1,
+   "events": 90
+  },
+  {
+   "date": "2025-11-06",
+   "pages": 1,
+   "events": 101
+  },
+  {
+   "date": "2025-11-07",
+   "pages": 1,
+   "events": 98
+  },
+  {
+   "date": "2025-11-08",
+   "pages": 1,
+   "events": 102
+  },
+  {
+   "date": "2025-11-09",
+   "pages": 1,
+   "events": 123
+  },
+  {
+   "date": "2025-11-10",
+   "pages": 1,
+   "events": 114
+  },
+  {
+   "date": "2025-11-11",
+   "pages": 1,
+   "events": 105
+  },
+  {
+   "date": "2025-11-12",
+   "pages": 1,
+   "events": 119
+  },
+  {
+   "date": "2025-11-13",
+   "pages": 1,
+   "events": 113
+  },
+  {
+   "date": "2025-11-14",
+   "pages": 1,
+   "events": 105
+  },
+  {
+   "date": "2025-11-15",
+   "pages": 1,
+   "events": 125
+  },
+  {
+   "date": "2025-11-16",
+   "pages": 1,
+   "events": 97
+  },
+  {
+   "date": "2025-11-17",
+   "pages": 1,
+   "events": 100
+  },
+  {
+   "date": "2025-11-18",
+   "pages": 1,
+   "events": 87
+  },
+  {
+   "date": "2025-11-19",
+   "pages": 1,
+   "events": 88
+  },
+  {
+   "date": "2025-11-20",
+   "pages": 1,
+   "events": 105
+  },
+  {
+   "date": "2025-11-21",
+   "pages": 1,
+   "events": 88
+  },
+  {
+   "date": "2025-11-22",
+   "pages": 1,
+   "events": 103
+  },
+  {
+   "date": "2025-11-23",
+   "pages": 1,
+   "events": 94
+  },
+  {
+   "date": "2025-11-24",
+   "pages": 1,
+   "events": 115
+  },
+  {
+   "date": "2025-11-25",
+   "pages": 1,
+   "events": 93
+  },
+  {
+   "date": "2025-11-26",
+   "pages": 1,
+   "events": 113
+  },
+  {
+   "date": "2025-11-27",
+   "pages": 1,
+   "events": 96
+  },
+  {
+   "date": "2025-11-28",
+   "pages": 1,
+   "events": 118
+  },
+  {
+   "date": "2025-11-29",
+   "pages": 1,
+   "events": 89
+  },
+  {
+   "date": "2025-11-30",
+   "pages": 1,
+   "events": 105
+  },
+  {
+   "date": "2025-12-01",
+   "pages": 1,
+   "events": 95
+  },
+  {
+   "date": "2025-12-02",
+   "pages": 1,
+   "events": 103
+  },
+  {
+   "date": "2025-12-03",
+   "pages": 1,
+   "events": 92
+  },
+  {
+   "date": "2025-12-04",
+   "pages": 1,
+   "events": 95
+  },
+  {
+   "date": "2025-12-05",
+   "pages": 1,
+   "events": 97
+  },
+  {
+   "date": "2025-12-06",
+   "pages": 1,
+   "events": 95
+  },
+  {
+   "date": "2025-12-07",
+   "pages": 1,
+   "events": 101
+  },
+  {
+   "date": "2025-12-08",
+   "pages": 1,
+   "events": 78
+  },
+  {
+   "date": "2025-12-09",
+   "pages": 1,
+   "events": 89
+  },
+  {
+   "date": "2025-12-10",
+   "pages": 1,
+   "events": 96
+  },
+  {
+   "date": "2025-12-11",
+   "pages": 1,
+   "events": 109
+  },
+  {
+   "date": "2025-12-12",
+   "pages": 1,
+   "events": 102
+  },
+  {
+   "date": "2025-12-13",
+   "pages": 1,
+   "events": 105
+  },
+  {
+   "date": "2025-12-14",
+   "pages": 1,
+   "events": 115
+  },
+  {
+   "date": "2025-12-15",
+   "pages": 1,
+   "events": 90
+  },
+  {
+   "date": "2025-12-16",
+   "pages": 1,
+   "events": 96
+  },
+  {
+   "date": "2025-12-17",
+   "pages": 1,
+   "events": 88
+  },
+  {
+   "date": "2025-12-18",
+   "pages": 1,
+   "events": 106
+  },
+  {
+   "date": "2025-12-19",
+   "pages": 1,
+   "events": 106
+  },
+  {
+   "date": "2025-12-20",
+   "pages": 1,
+   "events": 106
+  },
+  {
+   "date": "2025-12-21",
+   "pages": 1,
+   "events": 103
+  },
+  {
+   "date": "2025-12-22",
+   "pages": 1,
+   "events": 85
+  },
+  {
+   "date": "2025-12-23",
+   "pages": 1,
+   "events": 95
+  },
+  {
+   "date": "2025-12-24",
+   "pages": 1,
+   "events": 90
+  },
+  {
+   "date": "2025-12-25",
+   "pages": 1,
+   "events": 95
+  },
+  {
+   "date": "2025-12-26",
+   "pages": 1,
+   "events": 105
+  },
+  {
+   "date": "2025-12-27",
+   "pages": 1,
+   "events": 107
+  },
+  {
+   "date": "2025-12-28",
+   "pages": 1,
+   "events": 98
+  },
+  {
+   "date": "2025-12-29",
+   "pages": 1,
+   "events": 112
+  },
+  {
+   "date": "2025-12-30",
+   "pages": 1,
+   "events": 115
+  },
+  {
+   "date": "2025-12-31",
+   "pages": 1,
+   "events": 126
+  },
+  {
+   "date": "2026-01-01",
+   "pages": 1,
+   "events": 112
+  },
+  {
+   "date": "2026-01-02",
+   "pages": 1,
+   "events": 113
+  },
+  {
+   "date": "2026-01-03",
+   "pages": 1,
+   "events": 94
+  },
+  {
+   "date": "2026-01-04",
+   "pages": 1,
+   "events": 102
+  },
+  {
+   "date": "2026-01-05",
+   "pages": 1,
+   "events": 96
+  },
+  {
+   "date": "2026-01-06",
+   "pages": 1,
+   "events": 106
+  },
+  {
+   "date": "2026-01-07",
+   "pages": 1,
+   "events": 91
+  },
+  {
+   "date": "2026-01-08",
+   "pages": 1,
+   "events": 115
+  },
+  {
+   "date": "2026-01-09",
+   "pages": 1,
+   "events": 110
+  },
+  {
+   "date": "2026-01-10",
+   "pages": 1,
+   "events": 110
+  },
+  {
+   "date": "2026-01-11",
+   "pages": 1,
+   "events": 103
+  },
+  {
+   "date": "2026-01-12",
+   "pages": 1,
+   "events": 120
+  },
+  {
+   "date": "2026-01-13",
+   "pages": 1,
+   "events": 111
+  },
+  {
+   "date": "2026-01-14",
+   "pages": 1,
+   "events": 106
+  },
+  {
+   "date": "2026-01-15",
+   "pages": 1,
+   "events": 100
+  },
+  {
+   "date": "2026-01-16",
+   "pages": 1,
+   "events": 85
+  },
+  {
+   "date": "2026-01-17",
+   "pages": 1,
+   "events": 105
+  },
+  {
+   "date": "2026-01-18",
+   "pages": 1,
+   "events": 102
+  },
+  {
+   "date": "2026-01-19",
+   "pages": 1,
+   "events": 104
+  },
+  {
+   "date": "2026-01-20",
+   "pages": 1,
+   "events": 109
+  },
+  {
+   "date": "2026-01-21",
+   "pages": 1,
+   "events": 113
+  },
+  {
+   "date": "2026-01-22",
+   "pages": 1,
+   "events": 110
+  },
+  {
+   "date": "2026-01-23",
+   "pages": 1,
+   "events": 122
+  },
+  {
+   "date": "2026-01-24",
+   "pages": 1,
+   "events": 104
+  },
+  {
+   "date": "2026-01-25",
+   "pages": 1,
+   "events": 110
+  },
+  {
+   "date": "2026-01-26",
+   "pages": 1,
+   "events": 117
+  },
+  {
+   "date": "2026-01-27",
+   "pages": 1,
+   "events": 126
+  },
+  {
+   "date": "2026-01-28",
+   "pages": 1,
+   "events": 128
+  },
+  {
+   "date": "2026-01-29",
+   "pages": 1,
+   "events": 127
+  },
+  {
+   "date": "2026-01-30",
+   "pages": 1,
+   "events": 106
+  },
+  {
+   "date": "2026-01-31",
+   "pages": 1,
+   "events": 112
+  },
+  {
+   "date": "2026-02-01",
+   "pages": 1,
+   "events": 119
+  },
+  {
+   "date": "2026-02-02",
+   "pages": 1,
+   "events": 108
+  },
+  {
+   "date": "2026-02-03",
+   "pages": 1,
+   "events": 127
+  },
+  {
+   "date": "2026-02-04",
+   "pages": 1,
+   "events": 121
+  },
+  {
+   "date": "2026-02-05",
+   "pages": 1,
+   "events": 103
+  },
+  {
+   "date": "2026-02-06",
+   "pages": 1,
+   "events": 110
+  },
+  {
+   "date": "2026-02-07",
+   "pages": 1,
+   "events": 131
+  },
+  {
+   "date": "2026-02-08",
+   "pages": 1,
+   "events": 107
+  },
+  {
+   "date": "2026-02-09",
+   "pages": 1,
+   "events": 123
+  },
+  {
+   "date": "2026-02-10",
+   "pages": 1,
+   "events": 95
+  },
+  {
+   "date": "2026-02-11",
+   "pages": 1,
+   "events": 116
+  },
+  {
+   "date": "2026-02-12",
+   "pages": 1,
+   "events": 121
+  },
+  {
+   "date": "2026-02-13",
+   "pages": 1,
+   "events": 127
+  },
+  {
+   "date": "2026-02-14",
+   "pages": 1,
+   "events": 139
+  },
+  {
+   "date": "2026-02-15",
+   "pages": 1,
+   "events": 115
+  },
+  {
+   "date": "2026-02-16",
+   "pages": 1,
+   "events": 119
+  },
+  {
+   "date": "2026-02-17",
+   "pages": 1,
+   "events": 104
+  },
+  {
+   "date": "2026-02-18",
+   "pages": 1,
+   "events": 114
+  },
+  {
+   "date": "2026-02-19",
+   "pages": 1,
+   "events": 111
+  },
+  {
+   "date": "2026-02-20",
+   "pages": 1,
+   "events": 123
+  },
+  {
+   "date": "2026-02-21",
+   "pages": 1,
+   "events": 102
+  },
+  {
+   "date": "2026-02-22",
+   "pages": 1,
+   "events": 107
+  },
+  {
+   "date": "2026-02-23",
+   "pages": 1,
+   "events": 137
+  },
+  {
+   "date": "2026-02-24",
+   "pages": 1,
+   "events": 126
+  },
+  {
+   "date": "2026-02-25",
+   "pages": 1,
+   "events": 125
+  },
+  {
+   "date": "2026-02-26",
+   "pages": 1,
+   "events": 126
+  },
+  {
+   "date": "2026-02-27",
+   "pages": 1,
+   "events": 100
+  },
+  {
+   "date": "2026-02-28",
+   "pages": 1,
+   "events": 116
+  },
+  {
+   "date": "2026-03-01",
+   "pages": 1,
+   "events": 135
+  },
+  {
+   "date": "2026-03-02",
+   "pages": 1,
+   "events": 116
+  },
+  {
+   "date": "2026-03-03",
+   "pages": 1,
+   "events": 133
+  },
+  {
+   "date": "2026-03-04",
+   "pages": 1,
+   "events": 131
+  },
+  {
+   "date": "2026-03-05",
+   "pages": 1,
+   "events": 131
+  },
+  {
+   "date": "2026-03-06",
+   "pages": 1,
+   "events": 133
+  },
+  {
+   "date": "2026-03-07",
+   "pages": 1,
+   "events": 110
+  },
+  {
+   "date": "2026-03-08",
+   "pages": 1,
+   "events": 104
+  },
+  {
+   "date": "2026-03-09",
+   "pages": 1,
+   "events": 122
+  },
+  {
+   "date": "2026-03-10",
+   "pages": 1,
+   "events": 118
+  },
+  {
+   "date": "2026-03-11",
+   "pages": 1,
+   "events": 116
+  },
+  {
+   "date": "2026-03-12",
+   "pages": 1,
+   "events": 117
+  },
+  {
+   "date": "2026-03-13",
+   "pages": 1,
+   "events": 122
+  },
+  {
+   "date": "2026-03-14",
+   "pages": 1,
+   "events": 130
+  },
+  {
+   "date": "2026-03-15",
+   "pages": 1,
+   "events": 127
+  },
+  {
+   "date": "2026-03-16",
+   "pages": 1,
+   "events": 126
+  },
+  {
+   "date": "2026-03-17",
+   "pages": 1,
+   "events": 114
+  },
+  {
+   "date": "2026-03-18",
+   "pages": 1,
+   "events": 109
+  },
+  {
+   "date": "2026-03-19",
+   "pages": 1,
+   "events": 130
+  },
+  {
+   "date": "2026-03-20",
+   "pages": 1,
+   "events": 136
+  },
+  {
+   "date": "2026-03-21",
+   "pages": 1,
+   "events": 107
+  },
+  {
+   "date": "2026-03-22",
+   "pages": 1,
+   "events": 125
+  },
+  {
+   "date": "2026-03-23",
+   "pages": 1,
+   "events": 116
+  },
+  {
+   "date": "2026-03-24",
+   "pages": 1,
+   "events": 132
+  },
+  {
+   "date": "2026-03-25",
+   "pages": 1,
+   "events": 137
+  },
+  {
+   "date": "2026-03-26",
+   "pages": 1,
+   "events": 136
+  },
+  {
+   "date": "2026-03-27",
+   "pages": 1,
+   "events": 106
+  },
+  {
+   "date": "2026-03-28",
+   "pages": 1,
+   "events": 129
+  },
+  {
+   "date": "2026-03-29",
+   "pages": 1,
+   "events": 118
+  },
+  {
+   "date": "2026-03-30",
+   "pages": 1,
+   "events": 118
+  },
+  {
+   "date": "2026-03-31",
+   "pages": 1,
+   "events": 117
+  },
+  {
+   "date": "2026-04-01",
+   "pages": 1,
+   "events": 113
+  },
+  {
+   "date": "2026-04-02",
+   "pages": 1,
+   "events": 109
+  },
+  {
+   "date": "2026-04-03",
+   "pages": 1,
+   "events": 111
+  },
+  {
+   "date": "2026-04-04",
+   "pages": 1,
+   "events": 110
+  },
+  {
+   "date": "2026-04-05",
+   "pages": 1,
+   "events": 120
+  },
+  {
+   "date": "2026-04-06",
+   "pages": 1,
+   "events": 141
+  },
+  {
+   "date": "2026-04-07",
+   "pages": 1,
+   "events": 119
+  },
+  {
+   "date": "2026-04-08",
+   "pages": 1,
+   "events": 116
+  },
+  {
+   "date": "2026-04-09",
+   "pages": 1,
+   "events": 129
+  },
+  {
+   "date": "2026-04-10",
+   "pages": 1,
+   "events": 121
+  },
+  {
+   "date": "2026-04-11",
+   "pages": 1,
+   "events": 118
+  },
+  {
+   "date": "2026-04-12",
+   "pages": 1,
+   "events": 130
+  },
+  {
+   "date": "2026-04-13",
+   "pages": 1,
+   "events": 137
+  },
+  {
+   "date": "2026-04-14",
+   "pages": 1,
+   "events": 142
+  },
+  {
+   "date": "2026-04-15",
+   "pages": 1,
+   "events": 124
+  },
+  {
+   "date": "2026-04-16",
+   "pages": 1,
+   "events": 123
+  },
+  {
+   "date": "2026-04-17",
+   "pages": 1,
+   "events": 134
+  },
+  {
+   "date": "2026-04-18",
+   "pages": 1,
+   "events": 128
+  },
+  {
+   "date": "2026-04-19",
+   "pages": 1,
+   "events": 137
+  },
+  {
+   "date": "2026-04-20",
+   "pages": 1,
+   "events": 132
+  },
+  {
+   "date": "2026-04-21",
+   "pages": 1,
+   "events": 134
+  },
+  {
+   "date": "2026-04-22",
+   "pages": 1,
+   "events": 128
+  },
+  {
+   "date": "2026-04-23",
+   "pages": 1,
+   "events": 140
+  },
+  {
+   "date": "2026-04-24",
+   "pages": 1,
+   "events": 128
+  },
+  {
+   "date": "2026-04-25",
+   "pages": 1,
+   "events": 125
+  },
+  {
+   "date": "2026-04-26",
+   "pages": 1,
+   "events": 148
+  },
+  {
+   "date": "2026-04-27",
+   "pages": 1,
+   "events": 129
+  },
+  {
+   "date": "2026-04-28",
+   "pages": 1,
+   "events": 124
+  },
+  {
+   "date": "2026-04-29",
+   "pages": 1,
+   "events": 169
+  },
+  {
+   "date": "2026-04-30",
+   "pages": 1,
+   "events": 150
+  },
+  {
+   "date": "2026-05-01",
+   "pages": 1,
+   "events": 153
+  },
+  {
+   "date": "2026-05-02",
+   "pages": 1,
+   "events": 143
+  },
+  {
+   "date": "2026-05-03",
+   "pages": 1,
+   "events": 149
+  },
+  {
+   "date": "2026-05-04",
+   "pages": 1,
+   "events": 129
+  },
+  {
+   "date": "2026-05-05",
+   "pages": 1,
+   "events": 135
+  },
+  {
+   "date": "2026-05-06",
+   "pages": 1,
+   "events": 143
+  },
+  {
+   "date": "2026-05-07",
+   "pages": 1,
+   "events": 147
+  },
+  {
+   "date": "2026-05-08",
+   "pages": 1,
+   "events": 149
+  },
+  {
+   "date": "2026-05-09",
+   "pages": 1,
+   "events": 142
+  },
+  {
+   "date": "2026-05-10",
+   "pages": 1,
+   "events": 164
+  },
+  {
+   "date": "2026-05-11",
+   "pages": 1,
+   "events": 160
+  },
+  {
+   "date": "2026-05-12",
+   "pages": 1,
+   "events": 153
+  },
+  {
+   "date": "2026-05-13",
+   "pages": 1,
+   "events": 134
+  },
+  {
+   "date": "2026-05-14",
+   "pages": 1,
+   "events": 133
+  },
+  {
+   "date": "2026-05-15",
+   "pages": 1,
+   "events": 137
+  },
+  {
+   "date": "2026-05-16",
+   "pages": 1,
+   "events": 153
+  },
+  {
+   "date": "2026-05-17",
+   "pages": 1,
+   "events": 149
+  },
+  {
+   "date": "2026-05-18",
+   "pages": 1,
+   "events": 139
+  },
+  {
+   "date": "2026-05-19",
+   "pages": 1,
+   "events": 141
+  },
+  {
+   "date": "2026-05-20",
+   "pages": 1,
+   "events": 151
+  },
+  {
+   "date": "2026-05-21",
+   "pages": 1,
+   "events": 147
+  },
+  {
+   "date": "2026-05-22",
+   "pages": 1,
+   "events": 163
+  },
+  {
+   "date": "2026-05-23",
+   "pages": 1,
+   "events": 147
+  },
+  {
+   "date": "2026-05-24",
+   "pages": 1,
+   "events": 174
+  },
+  {
+   "date": "2026-05-25",
+   "pages": 1,
+   "events": 148
+  },
+  {
+   "date": "2026-05-26",
+   "pages": 1,
+   "events": 140
+  },
+  {
+   "date": "2026-05-27",
+   "pages": 1,
+   "events": 145
+  },
+  {
+   "date": "2026-05-28",
+   "pages": 1,
+   "events": 153
+  },
+  {
+   "date": "2026-05-29",
+   "pages": 1,
+   "events": 159
+  },
+  {
+   "date": "2026-05-30",
+   "pages": 1,
+   "events": 141
+  },
+  {
+   "date": "2026-05-31",
+   "pages": 1,
+   "events": 149
+  },
+  {
+   "date": "2026-06-01",
+   "pages": 1,
+   "events": 137
+  },
+  {
+   "date": "2026-06-02",
+   "pages": 1,
+   "events": 159
+  },
+  {
+   "date": "2026-06-03",
+   "pages": 1,
+   "events": 142
+  },
+  {
+   "date": "2026-06-04",
+   "pages": 1,
+   "events": 153
+  },
+  {
+   "date": "2026-06-05",
+   "pages": 1,
+   "events": 146
+  },
+  {
+   "date": "2026-06-06",
+   "pages": 1,
+   "events": 151
+  },
+  {
+   "date": "2026-06-07",
+   "pages": 1,
+   "events": 148
+  },
+  {
+   "date": "2026-06-08",
+   "pages": 1,
+   "events": 128
+  },
+  {
+   "date": "2026-06-09",
+   "pages": 1,
+   "events": 150
+  },
+  {
+   "date": "2026-06-10",
+   "pages": 1,
+   "events": 170
+  },
+  {
+   "date": "2026-06-11",
+   "pages": 1,
+   "events": 147
+  },
+  {
+   "date": "2026-06-12",
+   "pages": 1,
+   "events": 157
+  },
+  {
+   "date": "2026-06-13",
+   "pages": 1,
+   "events": 160
+  },
+  {
+   "date": "2026-06-14",
+   "pages": 1,
+   "events": 168
+  },
+  {
+   "date": "2026-06-15",
+   "pages": 1,
+   "events": 144
+  },
+  {
+   "date": "2026-06-16",
+   "pages": 1,
+   "events": 129
+  },
+  {
+   "date": "2026-06-17",
+   "pages": 1,
+   "events": 159
+  },
+  {
+   "date": "2026-06-18",
+   "pages": 1,
+   "events": 144
+  },
+  {
+   "date": "2026-06-19",
+   "pages": 1,
+   "events": 154
+  },
+  {
+   "date": "2026-06-20",
+   "pages": 1,
+   "events": 175
+  },
+  {
+   "date": "2026-06-21",
+   "pages": 1,
+   "events": 155
+  },
+  {
+   "date": "2026-06-22",
+   "pages": 1,
+   "events": 144
+  },
+  {
+   "date": "2026-06-23",
+   "pages": 1,
+   "events": 146
+  },
+  {
+   "date": "2026-06-24",
+   "pages": 1,
+   "events": 180
+  },
+  {
+   "date": "2026-06-25",
+   "pages": 1,
+   "events": 148
+  },
+  {
+   "date": "2026-06-26",
+   "pages": 1,
+   "events": 162
+  },
+  {
+   "date": "2026-06-27",
+   "pages": 1,
+   "events": 167
+  },
+  {
+   "date": "2026-06-28",
+   "pages": 1,
+   "events": 151
+  },
+  {
+   "date": "2026-06-29",
+   "pages": 1,
+   "events": 165
+  },
+  {
+   "date": "2026-06-30",
+   "pages": 1,
+   "events": 149
+  },
+  {
+   "date": "2026-07-01",
+   "pages": 1,
+   "events": 152
+  },
+  {
+   "date": "2026-07-02",
+   "pages": 1,
+   "events": 163
+  },
+  {
+   "date": "2026-07-03",
+   "pages": 1,
+   "events": 165
+  },
+  {
+   "date": "2026-07-04",
+   "pages": 1,
+   "events": 161
+  },
+  {
+   "date": "2026-07-05",
+   "pages": 1,
+   "events": 157
+  },
+  {
+   "date": "2026-07-06",
+   "pages": 1,
+   "events": 130
+  },
+  {
+   "date": "2026-07-07",
+   "pages": 1,
+   "events": 141
+  },
+  {
+   "date": "2026-07-08",
+   "pages": 1,
+   "events": 164
+  },
+  {
+   "date": "2026-07-09",
+   "pages": 1,
+   "events": 167
+  },
+  {
+   "date": "2026-07-10",
+   "pages": 1,
+   "events": 167
+  },
+  {
+   "date": "2026-07-11",
+   "pages": 1,
+   "events": 148
+  },
+  {
+   "date": "2026-07-12",
+   "pages": 1,
+   "events": 165
+  },
+  {
+   "date": "2026-07-13",
+   "pages": 1,
+   "events": 172
+  },
+  {
+   "date": "2026-07-14",
+   "pages": 1,
+   "events": 173
+  },
+  {
+   "date": "2026-07-15",
+   "pages": 1,
+   "events": 150
+  },
+  {
+   "date": "2026-07-16",
+   "pages": 1,
+   "events": 141
+  },
+  {
+   "date": "2026-07-17",
+   "pages": 1,
+   "events": 160
+  },
+  {
+   "date": "2026-07-18",
+   "pages": 1,
+   "events": 162
+  },
+  {
+   "date": "2026-07-19",
+   "pages": 1,
+   "events": 156
+  },
+  {
+   "date": "2026-07-20",
+   "pages": 1,
+   "events": 160
+  },
+  {
+   "date": "2026-07-21",
+   "pages": 1,
+   "events": 155
+  },
+  {
+   "date": "2026-07-22",
+   "pages": 1,
+   "events": 159
+  },
+  {
+   "date": "2026-07-23",
+   "pages": 1,
+   "events": 174
+  },
+  {
+   "date": "2026-07-24",
+   "pages": 1,
+   "events": 181
+  },
+  {
+   "date": "2026-07-25",
+   "pages": 1,
+   "events": 135
+  },
+  {
+   "date": "2026-07-26",
+   "pages": 1,
+   "events": 150
+  },
+  {
+   "date": "2026-07-27",
+   "pages": 1,
+   "events": 153
+  },
+  {
+   "date": "2026-07-28",
+   "pages": 1,
+   "events": 176
+  },
+  {
+   "date": "2026-07-29",
+   "pages": 1,
+   "events": 182
+  },
+  {
+   "date": "2026-07-30",
+   "pages": 1,
+   "events": 173
+  },
+  {
+   "date": "2026-07-31",
+   "pages": 1,
+   "events": 180
+  },
+  {
+   "date": "2026-08-01",
+   "pages": 1,
+   "events": 166
+  },
+  {
+   "date": "2026-08-02",
+   "pages": 1,
+   "events": 148
+  },
+  {
+   "date": "2026-08-03",
+   "pages": 1,
+   "events": 146
+  },
+  {
+   "date": "2026-08-04",
+   "pages": 1,
+   "events": 152
+  },
+  {
+   "date": "2026-08-05",
+   "pages": 1,
+   "events": 163
+  },
+  {
+   "date": "2026-08-06",
+   "pages": 1,
+   "events": 170
+  },
+  {
+   "date": "2026-08-07",
+   "pages": 1,
+   "events": 185
+  },
+  {
+   "date": "2026-08-08",
+   "pages": 1,
+   "events": 168
+  },
+  {
+   "date": "2026-08-09",
+   "pages": 1,
+   "events": 154
+  },
+  {
+   "date": "2026-08-10",
+   "pages": 1,
+   "events": 171
+  },
+  {
+   "date": "2026-08-11",
+   "pages": 1,
+   "events": 177
+  },
+  {
+   "date": "2026-08-12",
+   "pages": 1,
+   "events": 172
+  },
+  {
+   "date": "2026-08-13",
+   "pages": 1,
+   "events": 167
+  },
+  {
+   "date": "2026-08-14",
+   "pages": 1,
+   "events": 161
+  },
+  {
+   "date": "2026-08-15",
+   "pages": 1,
+   "events": 164
+  },
+  {
+   "date": "2026-08-16",
+   "pages": 1,
+   "events": 178
+  },
+  {
+   "date": "2026-08-17",
+   "pages": 1,
+   "events": 178
+  },
+  {
+   "date": "2026-08-18",
+   "pages": 1,
+   "events": 161
+  },
+  {
+   "date": "2026-08-19",
+   "pages": 1,
+   "events": 175
+  },
+  {
+   "date": "2026-08-20",
+   "pages": 1,
+   "events": 198
+  },
+  {
+   "date": "2026-08-21",
+   "pages": 1,
+   "events": 172
+  },
+  {
+   "date": "2026-08-22",
+   "pages": 1,
+   "events": 161
+  },
+  {
+   "date": "2026-08-23",
+   "pages": 1,
+   "events": 154
+  },
+  {
+   "date": "2026-08-24",
+   "pages": 1,
+   "events": 180
+  },
+  {
+   "date": "2026-08-25",
+   "pages": 1,
+   "events": 167
+  },
+  {
+   "date": "2026-08-26",
+   "pages": 1,
+   "events": 191
+  },
+  {
+   "date": "2026-08-27",
+   "pages": 1,
+   "events": 170
+  },
+  {
+   "date": "2026-08-28",
+   "pages": 1,
+   "events": 173
+  },
+  {
+   "date": "2026-08-29",
+   "pages": 1,
+   "events": 169
+  },
+  {
+   "date": "2026-08-30",
+   "pages": 2,
+   "events": 207
+  },
+  {
+   "date": "2026-08-31",
+   "pages": 1,
+   "events": 194
+  },
+  {
+   "date": "2026-09-01",
+   "pages": 1,
+   "events": 179
+  },
+  {
+   "date": "2026-09-02",
+   "pages": 1,
+   "events": 160
+  },
+  {
+   "date": "2026-09-03",
+   "pages": 1,
+   "events": 155
+  },
+  {
+   "date": "2026-09-04",
+   "pages": 1,
+   "events": 176
+  },
+  {
+   "date": "2026-09-05",
+   "pages": 1,
+   "events": 167
+  },
+  {
+   "date": "2026-09-06",
+   "pages": 1,
+   "events": 188
+  },
+  {
+   "date": "2026-09-07",
+   "pages": 1,
+   "events": 194
+  },
+  {
+   "date": "2026-09-08",
+   "pages": 2,
+   "events": 212
+  },
+  {
+   "date": "2026-09-09",
+   "pages": 1,
+   "events": 184
+  },
+  {
+   "date": "2026-09-10",
+   "pages": 1,
+   "events": 194
+  },
+  {
+   "date": "2026-09-11",
+   "pages": 1,
+   "events": 176
+  },
+  {
+   "date": "2026-09-12",
+   "pages": 1,
+   "events": 200
+  },
+  {
+   "date": "2026-09-13",
+   "pages": 1,
+   "events": 171
+  },
+  {
+   "date": "2026-09-14",
+   "pages": 1,
+   "events": 197
+  },
+  {
+   "date": "2026-09-15",
+   "pages": 1,
+   "events": 199
+  },
+  {
+   "date": "2026-09-16",
+   "pages": 1,
+   "events": 191
+  },
+  {
+   "date": "2026-09-17",
+   "pages": 2,
+   "events": 213
+  },
+  {
+   "date": "2026-09-18",
+   "pages": 2,
+   "events": 204
+  },
+  {
+   "date": "2026-09-19",
+   "pages": 1,
+   "events": 186
+  },
+  {
+   "date": "2026-09-20",
+   "pages": 2,
+   "events": 201
+  },
+  {
+   "date": "2026-09-21",
+   "pages": 2,
+   "events": 205
+  },
+  {
+   "date": "2026-09-22",
+   "pages": 1,
+   "events": 176
+  },
+  {
+   "date": "2026-09-23",
+   "pages": 1,
+   "events": 188
+  },
+  {
+   "date": "2026-09-24",
+   "pages": 1,
+   "events": 197
+  },
+  {
+   "date": "2026-09-25",
+   "pages": 2,
+   "events": 206
+  },
+  {
+   "date": "2026-09-26",
+   "pages": 2,
+   "events": 201
+  },
+  {
+   "date": "2026-09-27",
+   "pages": 1,
+   "events": 193
+  },
+  {
+   "date": "2026-09-28",
+   "pages": 1,
+   "events": 200
+  },
+  {
+   "date": "2026-09-29",
+   "pages": 1,
+   "events": 195
+  },
+  {
+   "date": "2026-09-30",
+   "pages": 2,
+   "events": 205
+  },
+  {
+   "date": "2026-10-01",
+   "pages": 1,
+   "events": 177
+  },
+  {
+   "date": "2026-10-02",
+   "pages": 2,
+   "events": 211
+  },
+  {
+   "date": "2026-10-03",
+   "pages": 1,
+   "events": 184
+  },
+  {
+   "date": "2026-10-04",
+   "pages": 2,
+   "events": 202
+  },
+  {
+   "date": "2026-10-05",
+   "pages": 1,
+   "events": 190
+  },
+  {
+   "date": "2026-10-06",
+   "pages": 1,
+   "events": 196
+  },
+  {
+   "date": "2026-10-07",
+   "pages": 1,
+   "events": 183
+  },
+  {
+   "date": "2026-10-08",
+   "pages": 1,
+   "events": 192
+  },
+  {
+   "date": "2026-10-09",
+   "pages": 2,
+   "events": 236
+  },
+  {
+   "date": "2026-10-10",
+   "pages": 2,
+   "events": 211
+  },
+  {
+   "date": "2026-10-11",
+   "pages": 2,
+   "events": 216
+  },
+  {
+   "date": "2026-10-12",
+   "pages": 2,
+   "events": 207
+  },
+  {
+   "date": "2026-10-13",
+   "pages": 2,
+   "events": 214
+  },
+  {
+   "date": "2026-10-14",
+   "pages": 2,
+   "events": 207
+  },
+  {
+   "date": "2026-10-15",
+   "pages": 1,
+   "events": 197
+  },
+  {
+   "date": "2026-10-16",
+   "pages": 1,
+   "events": 181
+  },
+  {
+   "date": "2026-10-17",
+   "pages": 2,
+   "events": 216
+  },
+  {
+   "date": "2026-10-18",
+   "pages": 2,
+   "events": 210
+  },
+  {
+   "date": "2026-10-19",
+   "pages": 1,
+   "events": 197
+  },
+  {
+   "date": "2026-10-20",
+   "pages": 2,
+   "events": 202
+  },
+  {
+   "date": "2026-10-21",
+   "pages": 2,
+   "events": 214
+  },
+  {
+   "date": "2026-10-22",
+   "pages": 2,
+   "events": 206
+  },
+  {
+   "date": "2026-10-23",
+   "pages": 1,
+   "events": 182
+  },
+  {
+   "date": "2026-10-24",
+   "pages": 2,
+   "events": 209
+  },
+  {
+   "date": "2026-10-25",
+   "pages": 1,
+   "events": 196
+  },
+  {
+   "date": "2026-10-26",
+   "pages": 2,
+   "events": 233
+  },
+  {
+   "date": "2026-10-27",
+   "pages": 1,
+   "events": 170
+  },
+  {
+   "date": "2026-10-28",
+   "pages": 2,
+   "events": 207
+  },
+  {
+   "date": "2026-10-29",
+   "pages": 1,
+   "events": 188
+  },
+  {
+   "date": "2026-10-30",
+   "pages": 2,
+   "events": 209
+  },
+  {
+   "date": "2026-10-31",
+   "pages": 2,
+   "events": 218
+  },
+  {
+   "date": "2026-11-01",
+   "pages": 2,
+   "events": 213
+  },
+  {
+   "date": "2026-11-02",
+   "pages": 2,
+   "events": 215
+  },
+  {
+   "date": "2026-11-03",
+   "pages": 1,
+   "events": 183
+  },
+  {
+   "date": "2026-11-04",
+   "pages": 2,
+   "events": 205
+  },
+  {
+   "date": "2026-11-05",
+   "pages": 1,
+   "events": 186
+  },
+  {
+   "date": "2026-11-06",
+   "pages": 2,
+   "events": 203
+  },
+  {
+   "date": "2026-11-07",
+   "pages": 2,
+   "events": 216
+  },
+  {
+   "date": "2026-11-08",
+   "pages": 2,
+   "events": 208
+  },
+  {
+   "date": "2026-11-09",
+   "pages": 2,
+   "events": 214
+  },
+  {
+   "date": "2026-11-10",
+   "pages": 2,
+   "events": 230
+  },
+  {
+   "date": "2026-11-11",
+   "pages": 2,
+   "events": 252
+  },
+  {
+   "date": "2026-11-12",
+   "pages": 2,
+   "events": 228
+  },
+  {
+   "date": "2026-11-13",
+   "pages": 2,
+   "events": 236
+  },
+  {
+   "date": "2026-11-14",
+   "pages": 2,
+   "events": 220
+  },
+  {
+   "date": "2026-11-15",
+   "pages": 2,
+   "events": 212
+  },
+  {
+   "date": "2026-11-16",
+   "pages": 2,
+   "events": 202
+  },
+  {
+   "date": "2026-11-17",
+   "pages": 1,
+   "events": 200
+  },
+  {
+   "date": "2026-11-18",
+   "pages": 2,
+   "events": 221
+  },
+  {
+   "date": "2026-11-19",
+   "pages": 2,
+   "events": 212
+  },
+  {
+   "date": "2026-11-20",
+   "pages": 2,
+   "events": 235
+  },
+  {
+   "date": "2026-11-21",
+   "pages": 2,
+   "events": 253
+  },
+  {
+   "date": "2026-11-22",
+   "pages": 2,
+   "events": 231
+  },
+  {
+   "date": "2026-11-23",
+   "pages": 2,
+   "events": 225
+  },
+  {
+   "date": "2026-11-24",
+   "pages": 2,
+   "events": 203
+  },
+  {
+   "date": "2026-11-25",
+   "pages": 2,
+   "events": 227
+  },
+  {
+   "date": "2026-11-26",
+   "pages": 2,
+   "events": 204
+  },
+  {
+   "date": "2026-11-27",
+   "pages": 2,
+   "events": 229
+  },
+  {
+   "date": "2026-11-28",
+   "pages": 2,
+   "events": 203
+  },
+  {
+   "date": "2026-11-29",
+   "pages": 2,
+   "events": 238
+  }
+ ]
+}
